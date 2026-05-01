@@ -1,0 +1,20 @@
+[package]
+name = "sapxers"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "sapxers"
+path = "src/main.rs"
+
+[dependencies]
+actix-web = "4"
+serde = { version = "1", features = ["derive"] }
+base64 = "0.22"
+image = { version = "0.25", features = ["png", "jpeg", "gif", "bmp"] }
+rusty-tesseract = "1.1"
+tokio = { version = "1", features = ["full"] }
+tempfile = "3"
+
+[profile.release]
+opt-level = 3
